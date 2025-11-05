@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+header img{
+    width: 200px;
+}
+header a{ 
+    text-decoration: none;
+    color: rgba(100, 19, 113, 0.731);
+}
+header .active{
+    color:#1FC69D;
+}
+/* hero section */
+.container{ 
+    width: 100vw;
+    height: 100vh;
+    background-image: url(./images/IMG-20251024-WA0017.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.col{
+    width: 95vw;
+    height: 70vh;
+
+}
+
+.col h1{
+    font-weight: 600;
+    font-size: 5vw;
+    color: #fff;
+}
+.col p{
+    width: 50vw;
+    font-size: 25px;
+    line-height: 2;
+    color: #360778;
+
+
+}
